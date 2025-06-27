@@ -23,3 +23,4 @@ Examples of processes that could be included:
 * `get_container()` https://github.com/The-Strategy-Unit/nhp_final_reports/blob/main/R/azure.R
 * gist from Tom https://gist.github.com/tomjemmett/a61f964500b1a44964810815744535b4
 * `get_container()` https://github.com/The-Strategy-Unit/nhp_outputs/blob/main/R/fct_get_data.R
+* various steps in https://github.com/The-Strategy-Unit/nhp_final_reports/blob/main/R/insert-into-template.R
