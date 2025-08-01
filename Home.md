@@ -1,3 +1,15 @@
+## Project scope - priority list
+
+1. [ ] Pull a model run (json) from Azure
+2. [ ] https://github.com/The-Strategy-Unit/nhp_reskit/issues/4
+3. [ ] https://github.com/The-Strategy-Unit/nhp_outputs/issues/265
+4. [ ] https://github.com/The-Strategy-Unit/nhp_tagged_runs/issues/26
+5. [ ] Replace [nhp functionality in {su.azure}](https://github.com/The-Strategy-Unit/su.azure/blob/main/R/nhp.R)
+6. [ ] Implement [`get_data` functionality from outputs app](https://github.com/The-Strategy-Unit/nhp_outputs/blob/main/R/fct_get_data.R) (canonical version of functionality)
+7. [ ] Ensure processes in [`final_reports/azure.R`](https://github.com/The-Strategy-Unit/nhp_final_reports/blob/main/R/azure.R) are replicable
+8. [ ] "We need to be able to obtain scenarios by ID, or by scheme/dataset/scheme code, or by metadata/tag, run stage, scenario_file"
+
+
 ## Project scope and antecedents: notes
 
 Linked issues:
