@@ -1,7 +1,7 @@
 ## Project scope - priority list
 
 1. [ ] Pull a model run (json) from Azure
-2. [ ] https://github.com/The-Strategy-Unit/nhp_reskit/issues/4
+2. [ ] [Create functions for combining model results sets](https://github.com/The-Strategy-Unit/nhp_reskit/issues/4)
 3. [ ] https://github.com/The-Strategy-Unit/nhp_outputs/issues/265
 4. [ ] https://github.com/The-Strategy-Unit/nhp_tagged_runs/issues/26
 5. [ ] Replace [nhp functionality in {su.azure}](https://github.com/The-Strategy-Unit/su.azure/blob/main/R/nhp.R)
